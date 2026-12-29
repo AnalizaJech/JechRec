@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>JechRec</string>
+    <key>CFBundleIdentifier</key><string>com.jech.jechrec</string>
+    <key>CFBundleName</key><string>JechRec</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>4.1</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleDevelopmentRegion</key><string>es</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSCameraUsageDescription</key>
+    <string>JechRec usa la cámara para mostrarte en tus grabaciones.</string>
+    <key>NSCameraUseContinuityCameraDeviceType</key><true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>JechRec usa el micrófono para grabar tu voz junto con la pantalla.</string>
+</dict>
+</plist>

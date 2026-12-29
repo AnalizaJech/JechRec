@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="JechRec, grabador de pantalla para macOS">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2d36"/><stop offset="1" stop-color="#0f1014"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f4b7c"/><stop offset="1" stop-color="#6b3f6e"/></linearGradient>
+</defs>
+<rect width="1280" height="420" rx="28" fill="url(#bg)"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<circle cx="112" cy="92" r="22" fill="none" stroke="#fff" stroke-width="4"/><circle cx="112" cy="92" r="11" fill="#ff453a"/>
+<text x="90" y="190" font-size="76" font-weight="700" fill="#fff">JechRec</text>
+<rect x="96" y="243.0" width="8" height="14" rx="4" fill="#8e8e93" opacity=".55"/><rect x="118" y="235.0" width="8" height="30" rx="4" fill="#8e8e93" opacity=".55"/><rect x="140" y="224.0" width="8" height="52" rx="4" fill="#8e8e93" opacity=".55"/><rect x="162" y="237.0" width="8" height="26" rx="4" fill="#8e8e93" opacity=".55"/><rect x="184" y="217.0" width="8" height="66" rx="4" fill="#8e8e93" opacity=".55"/><rect x="206" y="230.0" width="8" height="40" rx="4" fill="#8e8e93" opacity=".55"/><rect x="228" y="241.0" width="8" height="18" rx="4" fill="#8e8e93" opacity=".55"/><rect x="250" y="226.0" width="8" height="48" rx="4" fill="#8e8e93" opacity=".55"/><rect x="272" y="214.0" width="8" height="72" rx="4" fill="#8e8e93" opacity=".55"/><rect x="294" y="233.0" width="8" height="34" rx="4" fill="#8e8e93" opacity=".55"/><rect x="316" y="239.0" width="8" height="22" rx="4" fill="#8e8e93" opacity=".55"/><rect x="338" y="228.0" width="8" height="44" rx="4" fill="#8e8e93" opacity=".55"/><rect x="360" y="242.0" width="8" height="16" rx="4" fill="#8e8e93" opacity=".55"/><rect x="382" y="236.0" width="8" height="28" rx="4" fill="#8e8e93" opacity=".55"/>
+<text x="92" y="324" font-size="26" fill="#d1d1d6">Grabador de pantalla nativo para macOS</text>
+<text x="92" y="360" font-size="20" fill="#8e8e93">Pantalla, ventana o área, con cámara flotante</text>
+<rect x="640" y="56" width="570" height="308" rx="18" fill="#1c1c1e" stroke="#48484a" stroke-width="2"/>
+<circle cx="666" cy="80" r="6" fill="#ff5f57"/><circle cx="686" cy="80" r="6" fill="#febc2e"/><circle cx="706" cy="80" r="6" fill="#28c840"/>
+<rect x="656" y="100" width="538" height="248" rx="10" fill="url(#screen)"/>
+<rect x="690" y="132" width="250" height="14" rx="7" fill="#fff" opacity=".5"/><rect x="690" y="160" width="330" height="10" rx="5" fill="#fff" opacity=".25"/><rect x="690" y="182" width="290" height="10" rx="5" fill="#fff" opacity=".25"/>
+<circle cx="1120" cy="262" r="58" fill="#d9d3c7"/><circle cx="1120" cy="246" r="20" fill="#5b5b60"/><path d="M1084 306a36 34 0 0 1 72 0 58 58 0 0 1-72 0z" fill="#5b5b60"/>
+<rect x="770" y="288" width="234" height="44" rx="22" fill="#2c2c2e" opacity=".92"/>
+<circle cx="796" cy="310" r="7" fill="#ff453a"/><text x="814" y="317" font-size="19" font-weight="600" fill="#fff">00:42</text>
+<rect x="902" y="301" width="6" height="18" rx="2" fill="#fff"/><rect x="914" y="301" width="6" height="18" rx="2" fill="#fff"/>
+<rect x="956" y="302" width="16" height="16" rx="3" fill="#ff453a"/>
+</g>
+</svg>
